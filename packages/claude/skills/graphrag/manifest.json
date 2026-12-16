@@ -1,0 +1,15 @@
+{
+  "backend_required": true,
+  "default_mode": "verified_answer",
+  "engine": "graphrag",
+  "entrypoint": "SKILL.md",
+  "files": {
+    "SKILL.md": "0a0877ab385bbecb523cdade777ca21989f233a85eb434ad23f52eb59e7b856d",
+    "scripts/client.py": "896e54277c94ededfe1b9ba714bfdb1b730ed1190eb6cfc06c0ddfaf918973c7",
+    "scripts/query.py": "463460cd93cf2a584156df6aa571bcf98297e5a1a7258581d02b084b1e1a6180"
+  },
+  "minimum_python": "3.10",
+  "name": "graphrag",
+  "schema_version": 1,
+  "version": "2.0.0"
+}

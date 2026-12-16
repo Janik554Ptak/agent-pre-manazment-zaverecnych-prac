@@ -1,0 +1,144 @@
+{
+  "Technická univerzita v Košiciach": {
+    "101201": {
+      "lead": 6,
+      "name": "Ústav podnikania a manažmentu",
+      "short": "ÚPM",
+      "voters": 6,
+      "votes": 6
+    },
+    "101401": {
+      "lead": 4,
+      "name": "Ústav montánnych vied a ochrany životného prostredia",
+      "short": "ÚMVOŽP",
+      "voters": 6,
+      "votes": 5
+    },
+    "101601": {
+      "lead": 5,
+      "name": "Ústav logistiky priemyslu a dopravy",
+      "short": "ÚLPD",
+      "voters": 5,
+      "votes": 5
+    },
+    "103102": {
+      "lead": 4,
+      "name": "Katedra aplikovanej mechaniky a mechatroniky",
+      "short": "KAMM",
+      "voters": 4,
+      "votes": 4
+    },
+    "103201": {
+      "lead": 6,
+      "name": "Katedra technológií a materiálov",
+      "short": "KTM",
+      "voters": 6,
+      "votes": 6
+    },
+    "103203": {
+      "lead": 6,
+      "name": "Katedra manažmentu a ekonomiky",
+      "short": "KME",
+      "voters": 6,
+      "votes": 6
+    },
+    "103402": {
+      "lead": 5,
+      "name": "Katedra environmentalistiky a riadenia procesov",
+      "short": "KERP",
+      "voters": 5,
+      "votes": 5
+    },
+    "104004": {
+      "lead": 6,
+      "name": "Katedra kybernetiky a umelej inteligencie",
+      "short": "KKUI",
+      "voters": 6,
+      "votes": 6
+    },
+    "104007": {
+      "lead": 5,
+      "name": "Katedra elektroenergetiky",
+      "short": "KE",
+      "voters": 5,
+      "votes": 5
+    },
+    "104009": {
+      "lead": 6,
+      "name": "Katedra počítačov a informatiky",
+      "short": "KPI",
+      "voters": 6,
+      "votes": 6
+    },
+    "105201": {
+      "lead": 5,
+      "name": "Ústav budov a prostredia",
+      "short": "ÚBP",
+      "voters": 5,
+      "votes": 5
+    },
+    "106003": {
+      "lead": 4,
+      "name": "Katedra výrobných technológií",
+      "short": "KVT",
+      "voters": 4,
+      "votes": 4
+    },
+    "106005": {
+      "lead": 2,
+      "name": "Katedra manažmentu výroby",
+      "short": "KMV",
+      "voters": 5,
+      "votes": 3
+    },
+    "107002": {
+      "lead": 3,
+      "name": "Katedra bankovníctva a investovania",
+      "short": "KBI",
+      "voters": 5,
+      "votes": 4
+    },
+    "107003": {
+      "lead": 2,
+      "name": "Katedra ekonomických teórií",
+      "short": "KET",
+      "voters": 4,
+      "votes": 3
+    },
+    "108003": {
+      "lead": 4,
+      "name": "Katedra architektúry",
+      "short": "KA",
+      "voters": 4,
+      "votes": 4
+    },
+    "109003": {
+      "lead": 2,
+      "name": "Katedra avioniky",
+      "short": "KA",
+      "voters": 4,
+      "votes": 3
+    },
+    "109005": {
+      "lead": 2,
+      "name": "Katedra letovej prípravy",
+      "short": "KLP",
+      "voters": 4,
+      "votes": 3
+    },
+    "109006": {
+      "lead": 3,
+      "name": "Katedra leteckého inžinierstva",
+      "short": "KLI",
+      "voters": 5,
+      "votes": 4
+    },
+    "109007": {
+      "lead": 5,
+      "name": "Katedra manažmentu leteckej prevádzky",
+      "short": "KMLP",
+      "voters": 5,
+      "votes": 5
+    }
+  }
+}

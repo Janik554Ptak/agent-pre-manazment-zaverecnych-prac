@@ -1,0 +1,15 @@
+{
+  "backend_required": true,
+  "default_mode": "verified_answer",
+  "engine": "rag",
+  "entrypoint": "SKILL.md",
+  "files": {
+    "SKILL.md": "5bab4b20bbd5913047924050b726e75df9e1a89b7fea485fc11b7a3057fc38c0",
+    "scripts/client.py": "896e54277c94ededfe1b9ba714bfdb1b730ed1190eb6cfc06c0ddfaf918973c7",
+    "scripts/query.py": "45b11453ec25d1f64ead7687638bab6ebbe5f69be0c7f51cf1dfb1836108af10"
+  },
+  "minimum_python": "3.10",
+  "name": "rag",
+  "schema_version": 1,
+  "version": "2.0.0"
+}

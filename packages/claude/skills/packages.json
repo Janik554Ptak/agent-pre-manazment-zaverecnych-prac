@@ -1,0 +1,15 @@
+{
+  "packages": [
+    {
+      "folder": "rag",
+      "manifest_sha256": "83d047efc01953d8ee6d88f8661dda98b47706f869c7f53a19b14074be9fae6e",
+      "name": "rag"
+    },
+    {
+      "folder": "graphrag",
+      "manifest_sha256": "4d997d06e2b3628f0ce630ec70371d49451e0402a77f3a6942b48456c8ee3cac",
+      "name": "graphrag"
+    }
+  ],
+  "schema_version": 2
+}

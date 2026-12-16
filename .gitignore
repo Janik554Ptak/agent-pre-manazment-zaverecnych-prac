@@ -1,0 +1,33 @@
+.env
+data/
+docs/
+integrations/
+experiments/
+*.md
+!/README.md
+!/packages/claude/skills/rag/SKILL.md
+!/packages/claude/skills/graphrag/SKILL.md
+.env.*
+packages/claude/*.local.json
+runtime_assets/*
+!runtime_assets/.gitkeep
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.swp
+*.swo
+.pytest_cache/
+.coverage
+htmlcov/
+*:Zone.Identifier
+
+# Private local chat export, never versioned
+/txt
+
+# Local-only material such as docs, experiments and evaluation code.
+/local/
+/tools/evaluation/
+/tools/graphrag/evaluation/
+/tools/rag/evaluation/
+/tools/knowledge/questions.json

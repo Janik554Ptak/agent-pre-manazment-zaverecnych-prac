@@ -1,0 +1,43 @@
+# Template of the workflow .gitea/workflows/sync-zpwiki.yml for the master branch.
+name: Denna aktualizacia zpwiki forku
+
+"on":
+  push:
+    branches: [master]
+    paths:
+      - .gitea/workflows/sync-zpwiki.yml
+      - tools/git_runner/sync_fork.sh
+      - tools/git_runner/ssh_known_hosts
+  schedule:
+    - cron: "0 3 * * *"
+
+jobs:
+  sync-wiki:
+    runs-on: zpwiki-sync
+    timeout-minutes: 10
+    steps:
+      - name: Pripravit Git a Bash
+        shell: sh
+        run: apk add --no-cache bash git openssh-client ca-certificates curl
+
+      - name: Synchronizovat fork s hlavnou wiki
+        shell: bash
+        env:
+          ZPWIKI_SYNC_SSH_KEY: ${{ secrets.ZPWIKI_SYNC_SSH_KEY }}
+          WORKFLOW_SHA: ${{ gitea.sha }}
+        run: |
+          set -euo pipefail
+          set +x
+          if [[ ! "$WORKFLOW_SHA" =~ ^[0-9a-fA-F]{40}$ ]]; then
+            echo "Chyba platna Git revizia workflow." >&2
+            exit 1
+          fi
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          for file in sync_fork.sh ssh_known_hosts; do
+            curl --fail --silent --show-error --proto '=https' \
+              --connect-timeout 15 --max-time 60 --retry 2 \
+              "https://git.kemt.fei.tuke.sk/jp170na/dp-zp-agent/raw/commit/$WORKFLOW_SHA/tools/git_runner/$file" \
+              --output "$work/$file"
+          done
+          bash "$work/sync_fork.sh"

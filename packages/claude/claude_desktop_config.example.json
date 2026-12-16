@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zpwiki": {
+      "command": "/absolute/path/zp-agent/.venv/bin/python",
+      "args": ["/absolute/path/zp-agent/packages/claude/mcp_server.py"],
+      "env": {
+        "ZP_AGENT_CONFIG": "/absolute/private/path/zp-agent.json"
+      }
+    }
+  }
+}

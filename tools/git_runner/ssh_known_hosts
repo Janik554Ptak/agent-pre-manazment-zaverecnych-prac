@@ -1,0 +1,2 @@
+# Public ED25519 host key from the existing trusted KEMT known_hosts entry.
+git.kemt.fei.tuke.sk ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFIld4P1+7qu4pDpzxDcZYYktt34jxgvWgyiiRsqPogB

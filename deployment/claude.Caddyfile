@@ -1,0 +1,4 @@
+# Replace the domain with your own.
+mcp.example.com {
+    reverse_proxy 127.0.0.1:8001
+}

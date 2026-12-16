@@ -1,0 +1,2 @@
+# Optional MCP bridge for Claude web, Desktop and Code; not needed by skill scripts.
+mcp==1.30.0
